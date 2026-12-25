@@ -1,0 +1,27 @@
+{
+  "name": "مُنشئ الأسئلة الامتحانية الشامل",
+  "short_name": "مُنشئ الامتحانات",
+  "description": "برنامج متكامل لكتابة الأسئلة الامتحانية للمواد العلمية والأدبية والفنية مع حزمة الرياضيات الكاملة",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#f1f5f9",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
